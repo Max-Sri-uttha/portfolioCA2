@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Components and features | Max Sri-uttha Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { font-family: Inter, system-ui, Arial, sans-serif; color: #14213d; }
+    h1, h2 { font-weight: 700; }
+    .url-box { background: #e6f4f2; border: 1px solid #0f766e; border-radius: .75rem; padding: 1rem 1.25rem; }
+    th { white-space: nowrap; }
+    td:first-child { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main class="container py-5" style="max-width: 1100px;">
+    <p class="text-uppercase small fw-semibold" style="color:#0f766e; letter-spacing:.1em;">Data Visualisation CA 2</p>
+    <h1 class="mb-1">Portfolio website: components and features</h1>
+    <p class="mb-4">Max James Sri-uttha, built with Bootstrap 5.3.8</p>
+
+    <section class="mb-5">
+      <h2 class="h4">Where the site is hosted</h2>
+      <div class="url-box">
+                <a href="https://max-sri-uttha.github.io/portfolio/CA2/">https://max-sri-uttha.github.io/portfolio/CA2/</a>
+      </div>
+    </section>
+
+    <section class="mb-5">
+      <h2 class="h4">Bootstrap components I used</h2>
+      <div class="table-responsive">
+        <table class="table table-striped align-middle">
+          <thead class="table-dark">
+            <tr><th scope="col">Component</th><th scope="col">Where</th><th scope="col">Why I used it</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Navbar and collapse</td><td>Top of the page</td><td>The menu stays in the same place the whole way down and turns into a hamburger menu on phones.</td></tr>
+            <tr><td>ScrollSpy</td><td>Navbar</td><td>The menu link for the section you're looking at lights up, so you always know where you are on the page.</td></tr>
+            <tr><td>Grid (container, row, col, row-cols, gutters)</td><td>Every section</td><td>Columns sit side by side on a laptop and stack on a phone.</td></tr>
+            <tr><td>Buttons and button group</td><td>Top section, project filters</td><td>Each area has one solid teal button for the main action. Anything less important gets an outline button so it doesn't compete.</td></tr>
+            <tr><td>Modal (two of them)</td><td>"Contact info" button and each project's "View details" button</td><td>My contact details are one click away. Project descriptions only open when someone asks for them, which keeps the cards short.</td></tr>
+            <tr><td>Accordion</td><td>Education</td><td>Four years of modules would be a very long page. Only one year is open at a time.</td></tr>
+            <tr><td>Tables (table-hover)</td><td>Inside each year in Education</td><td>Modules and grades line up in two columns so they're quick to read down.</td></tr>
+            <tr><td>Cards</td><td>About, projects, experience, contact form</td><td>Each card holds one thing, so related information is grouped together.</td></tr>
+            <tr><td>Badges</td><td>Project years, job dates, grades</td><td>Short labels. The grade badges always show the letter as well as a colour, so you don't need to see colour to read them.</td></tr>
+            <tr><td>Navs and tabs</td><td>Skills</td><td>Technical and professional skills are on separate tabs so you see one list at a time.</td></tr>
+            <tr><td>List groups</td><td>Quick facts, achievements, contact details</td><td>Simple lists with an icon on each line, easy to scan.</td></tr>
+            <tr><td>Forms and validation styles</td><td>Contact section</td><td>Every field has a label, required fields have a star, and errors show up right under the field that's wrong.</td></tr>
+            <tr><td>Input group</td><td>Project search</td><td>The magnifying glass makes it obvious the box is for searching.</td></tr>
+            <tr><td>Alert</td><td>After sending the form</td><td>Tells the person their message went through.</td></tr>
+            <tr><td>Spinner</td><td>Send button</td><td>Shows the form is working. The button is disabled at the same time so nobody sends twice.</td></tr>
+            <tr><td>Toast</td><td>Copy email button</td><td>A small pop-up saying the email was copied. It doesn't cover the page.</td></tr>
+            <tr><td>Utility classes (spacing, flex, display, visually-hidden, img-fluid)</td><td>All over the site</td><td>Even spacing, images that resize, and a hidden "skip to main content" link for keyboard users.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="mb-5">
+      <h2 class="h4">My own JavaScript features (js/myScripts.js)</h2>
+      <p>I wrote these myself. They're separate from what Bootstrap does on its own.</p>
+      <div class="table-responsive">
+        <table class="table table-striped align-middle">
+          <thead class="table-dark">
+            <tr><th scope="col">Feature</th><th scope="col">What it does</th><th scope="col">UX principle</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1. Project filter and live search (dynamic content)</td><td>The All / Web / AI &amp; ML / Data buttons and the search box hide and show project cards as you type. A line underneath says how many projects are showing. If nothing matches, a message appears with a button to show everything again.</td><td>Visibility of system status, flexibility and efficiency of use, empty states, user control and freedom</td></tr>
+            <tr><td>2. Grades built from data (dynamic content)</td><td>The Education section is generated from a list of modules and grades in the JavaScript file. To change a grade I edit one line and the accordion, table and badge all update.</td><td>Consistency and standards</td></tr>
+            <tr><td>3. Contact form checking</td><td>When you press send it checks every field, shows the errors beside the right fields and jumps to the first one. The message box has a character counter. A valid form shows "Sending…" and then a thank-you message using your first name.</td><td>Error prevention, helping users recover from errors, loading and success states</td></tr>
+            <tr><td>4. One project modal for all projects</td><td>Instead of four separate pop-ups there's one, and it fills in the title, year, description, technologies and icon of whichever project you clicked.</td><td>Progressive disclosure, consistency</td></tr>
+            <tr><td>5. Copy email</td><td>Copies my email address to your clipboard and confirms it with a toast.</td><td>Less effort for the user, visibility of system status</td></tr>
+            <tr><td>6. Back-to-top button</td><td>Appears once you've scrolled a good bit down the page.</td><td>User control and freedom</td></tr>
+            <tr><td>7. Small navigation fixes</td><td>On a phone, the menu closes after you pick a link. "Send a message" in the contact pop-up closes it and takes you straight to the form.</td><td>Fewer steps on mobile</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="mb-5">
+      <h2 class="h4">Design and accessibility decisions</h2>
+      <p>The top of the page is built around my name. It's the biggest thing on the screen, with one sentence about what I do and one main button underneath, so visitors know straight away who I am and where to click.</p>
+      <p>Every section follows the same pattern: a small teal label, a heading, then the content. The background alternates between white and light grey, which separates the sections without needing lines or borders.</p>
+      <p>I checked the colours for contrast. The teal (#0f766e) and the dark navy text both pass WCAG AA on white, and so do the grade badge colours.</p>
+      <p>You can use the whole site with just a keyboard. There's a skip link at the very top, and every link, button and form field gets a clear outline when it's selected.</p>
+      <p>I tested it in Chrome DevTools at 390px (phone), 768px (tablet) and 1440px (desktop). Nothing scrolls sideways, and buttons are at least 44px tall so they're easy to tap.</p>
+      <p>If someone has "reduce motion" turned on in their device settings, the animations switch off.</p>
+      <p>I left my home address, phone number and date of birth off the site because it's public.</p>
+    </section>
+
+    <p><a href="index.html">&larr; Back to the portfolio</a></p>
+  </main>
+</body>
+</html>

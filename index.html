@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Max James Sri-uttha, final-year Computing student at TU Dublin.">
+  <title>Max Sri-uttha | Computing Portfolio</title>
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+ 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+ 
+  <link href="css/styles.css" rel="stylesheet">
+
+
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script defer src="js/myScripts.js"></script>
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-root-margin="0px 0px -60%" tabindex="0">
+
+  <a class="visually-hidden-focusable skip-link" href="#main">Skip to main content</a>
+
+
+  <nav class="navbar navbar-expand-lg site-nav fixed-top" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="#home">Max<span class="brand-dot">.</span></a>
+
+      <div class="d-flex align-items-center gap-2 order-lg-last">
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navLinks"
+                aria-controls="navLinks" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse" id="navLinks">
+        <ul class="navbar-nav ms-auto me-lg-3" id="mainNav">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    
+    <header id="home" class="hero">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-7 order-2 order-lg-1">
+            <p class="eyebrow">Final-year Computing student &middot; TU Dublin</p>
+            <h1 class="display-name">Max James<br>Sri-uttha</h1>
+            <p class="lead hero-lead">
+              I build web applications with Django and JavaScript, and I'm now applying
+              machine learning to real data, from shark images to Irish house prices.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a class="btn btn-accent btn-lg" href="#projects">
+                <i class="bi bi-grid-1x2 me-2" aria-hidden="true"></i>View my projects
+              </a>
+              <button class="btn btn-outline-ink btn-lg" type="button"
+                      data-bs-toggle="modal" data-bs-target="#contactModal">
+                <i class="bi bi-person-lines-fill me-2" aria-hidden="true"></i>Contact info
+              </button>
+            </div>
+          </div>
+          <div class="col-lg-5 order-1 order-lg-2 text-center">
+            <div class="portrait-frame">
+              <img src="images/max.jpg" class="img-fluid portrait"
+                   width="400" height="400" alt="Portrait of Max Sri-uttha">
+              <span class="status-pill"><span class="status-dot" aria-hidden="true"></span>Open to graduate roles</span>
+            </div>
+          </div>
+        </div>
+
+       
+        <div class="row row-cols-2 row-cols-md-4 g-3 stats-strip">
+          <div class="col"><div class="stat"><span class="stat-num">4</span><span class="stat-label">major projects</span></div></div>
+          <div class="col"><div class="stat"><span class="stat-num">3</span><span class="stat-label">customer-facing jobs since 2020</span></div></div>
+          <div class="col"><div class="stat"><span class="stat-num">A</span><span class="stat-label">Cloud Services &amp; Distributed Computing</span></div></div>
+          <div class="col"><div class="stat"><span class="stat-num"><i class="bi bi-check2-circle" aria-hidden="true"></i></span><span class="stat-label">on-campus internship completed</span></div></div>
+        </div>
+      </div>
+    </header>
+
+   
+    <section id="about" class="section-pad">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-7">
+            <p class="eyebrow">About me</p>
+            <h2 class="section-title">Developer with a customer-service backbone</h2>
+            <p>
+              I'm a final-year Computing student at TU Dublin. Across my degree I've moved from
+              building Django web apps, like a car sales platform and an auto parts shop with stock
+              control, to deep learning and data analysis in fourth year.
+            </p>
+            <p>
+              Alongside college I've worked in retail since 2020. At Tesco my manager trusts me to
+              train new staff, and years on busy tills have taught me to stay calm under
+              pressure, communicate clearly and put the user first. I bring that same mindset to
+              software.
+            </p>
+            <p class="mb-0">
+              I'm looking for a graduate or junior role in software development or data, where I can
+              keep learning from an experienced team.
+            </p>
+          </div>
+          <aside class="col-lg-5">
+            <div class="card info-card h-100">
+              <div class="card-body">
+                <h3 class="h5 card-title mb-3">Quick facts</h3>
+                <ul class="list-group list-group-flush">
+                  <li class="list-group-item"><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>Based in Dublin</li>
+                  <li class="list-group-item"><i class="bi bi-mortarboard me-2" aria-hidden="true"></i>BSc Computing, TU Dublin (TU859)</li>
+                  <li class="list-group-item"><i class="bi bi-briefcase me-2" aria-hidden="true"></i>Customer Sales Assistant, Tesco</li>
+                  <li class="list-group-item"><i class="bi bi-translate me-2" aria-hidden="true"></i>Irish / Canadian citizen</li>
+                  <li class="list-group-item"><i class="bi bi-calendar-check me-2" aria-hidden="true"></i>Available for roles from 2027</li>
+                </ul>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="education" class="section-pad section-tint">
+      <div class="container">
+        <p class="eyebrow">Education</p>
+        <h2 class="section-title">BSc in Computing &middot; TU Dublin</h2>
+        <p class="section-intro">
+          Expand a year to see the modules and grades. Grades are shown as letters; the colour is a visual aid only.
+        </p>
+
+        <div class="row g-4">
+          <div class="col-lg-8">
+    
+            <div class="accordion" id="gradesAccordion" aria-live="polite">
+              <noscript><p>Turn on JavaScript to see module grades.</p></noscript>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="card info-card">
+              <div class="card-body">
+                <h3 class="h5 card-title">Highlights</h3>
+                <ul class="list-unstyled highlight-list mb-0">
+                  <li><span class="grade-badge grade-a">A</span>Cloud Services &amp; Distributed Computing</li>
+                  <li><span class="grade-badge grade-b">B</span>Data Structures &amp; Algorithms</li>
+                  <li><span class="grade-badge grade-b">B</span>Server-side Web Development</li>
+                  <li><span class="grade-badge grade-b">B</span>Big Data Technologies</li>
+                  <li><span class="grade-badge grade-b">B</span>2nd year group project</li>
+                </ul>
+              </div>
+            </div>
+            <div class="legend mt-3" aria-hidden="true">
+              <span><span class="grade-badge grade-a">A</span>Excellent</span>
+              <span><span class="grade-badge grade-b">B</span>Very good</span>
+              <span><span class="grade-badge grade-c">C</span>Good</span>
+              <span><span class="grade-badge grade-d">D</span>Pass</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section-pad">
+      <div class="container">
+        <p class="eyebrow">Projects</p>
+        <h2 class="section-title">Things I've built</h2>
+        <p class="section-intro">Filter by type or search by technology, e.g. "Django" or "TensorFlow".</p>
+
+      
+        <div class="row g-3 align-items-end mb-2">
+          <div class="col-md-7">
+            <div class="btn-group flex-wrap" role="group" aria-label="Filter projects by type">
+              <button class="btn btn-filter active" type="button" data-filter="all" aria-pressed="true">All</button>
+              <button class="btn btn-filter" type="button" data-filter="web" aria-pressed="false">Web</button>
+              <button class="btn btn-filter" type="button" data-filter="ai" aria-pressed="false">AI &amp; ML</button>
+              <button class="btn btn-filter" type="button" data-filter="data" aria-pressed="false">Data</button>
+            </div>
+          </div>
+          <div class="col-md-5">
+            <label class="form-label small fw-semibold" for="projectSearch">Search projects</label>
+            <div class="input-group">
+              <span class="input-group-text"><i class="bi bi-search" aria-hidden="true"></i></span>
+              <input class="form-control" id="projectSearch" type="search" placeholder="e.g. Django, CNN, Python">
+            </div>
+          </div>
+        </div>
+        <p id="resultCount" class="result-count" role="status" aria-live="polite"></p>
+
+        <div class="row g-4" id="projectGrid">
+
+          <div class="col-md-6 col-xl-3 project-item" data-category="web"
+               data-search="car sales platform django python html css javascript web 2nd year">
+            <article class="card project-card h-100">
+              <div class="project-thumb thumb-web"><i class="bi bi-car-front" aria-hidden="true"></i></div>
+              <div class="card-body d-flex flex-column">
+                <span class="badge text-bg-light year-badge">2nd year</span>
+                <h3 class="h5 card-title mt-2">Car Sales Platform</h3>
+                <p class="card-text">Django site for browsing, comparing and buying vehicles.</p>
+                <div class="tech-tags mb-3"><span>Django</span><span>Python</span><span>HTML/CSS</span></div>
+                <button class="btn btn-outline-ink mt-auto" type="button"
+                        data-bs-toggle="modal" data-bs-target="#projectModal"
+                        data-title="Car Sales Platform"
+                        data-year="2nd year"
+                        data-tech="Django, Python, HTML, CSS, JavaScript"
+                        data-description="A Django-based web platform where users can browse, compare and purchase vehicles through a simple, intuitive interface. It was my first full-stack project and taught me models, views, templates and user accounts in Django. What I learned here made my next project much faster to build."
+                        data-icon="bi-car-front">View details</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-3 project-item" data-category="web"
+               data-search="auto parts e-commerce stock control inventory django python sales analytics web 3rd year">
+            <article class="card project-card h-100">
+              <div class="project-thumb thumb-web2"><i class="bi bi-gear-wide-connected" aria-hidden="true"></i></div>
+              <div class="card-body d-flex flex-column">
+                <span class="badge text-bg-light year-badge">3rd year</span>
+                <h3 class="h5 card-title mt-2">Auto Parts E-Commerce</h3>
+                <p class="card-text">Online shop with built-in stock control and sales analytics.</p>
+                <div class="tech-tags mb-3"><span>Django</span><span>Python</span><span>SQL</span></div>
+                <button class="btn btn-outline-ink mt-auto" type="button"
+                        data-bs-toggle="modal" data-bs-target="#projectModal"
+                        data-title="Auto Parts E-Commerce System"
+                        data-year="3rd year"
+                        data-tech="Django, Python, SQL, HTML, CSS"
+                        data-description="A complete car parts e-commerce system with an integrated stock control system. It tracks inventory, automates reordering when stock runs low, and gives the owner sales analytics to see what is selling."
+                        data-icon="bi-gear-wide-connected">View details</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-3 project-item" data-category="ai"
+               data-search="shark species image classifier cnn deep learning tensorflow keras python ai machine learning 4th year">
+            <article class="card project-card h-100">
+              <div class="project-thumb thumb-ai"><i class="bi bi-water" aria-hidden="true"></i></div>
+              <div class="card-body d-flex flex-column">
+                <span class="badge text-bg-light year-badge">4th year</span>
+                <h3 class="h5 card-title mt-2">Shark Species Classifier</h3>
+                <p class="card-text">CNN that identifies four shark species from photos.</p>
+                <div class="tech-tags mb-3"><span>TensorFlow</span><span>Keras</span><span>CNN</span></div>
+                <button class="btn btn-outline-ink mt-auto" type="button"
+                        data-bs-toggle="modal" data-bs-target="#projectModal"
+                        data-title="Shark Species Image Classifier"
+                        data-year="4th year"
+                        data-tech="Python, TensorFlow, Keras, Convolutional Neural Networks"
+                        data-description="A convolutional neural network that classifies images into four shark species: Great White, Hammerhead, Tiger Shark and Whale Shark. I prepared the image dataset, trained and tuned the model, and evaluated it with accuracy, loss curves and a confusion matrix."
+                        data-icon="bi-water">View details</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-3 project-item" data-category="data ai"
+               data-search="irish property price index forecasting cso hpm09 time series python machine learning data final year project fyp 4th year">
+            <article class="card project-card h-100">
+              <div class="project-thumb thumb-data"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i></div>
+              <div class="card-body d-flex flex-column">
+                <span class="badge text-bg-light year-badge">Final year project</span>
+                <h3 class="h5 card-title mt-2">Irish Property Price Prediction</h3>
+                <p class="card-text">Predicting the Residential Property Price Index from CSO data.</p>
+                <div class="tech-tags mb-3"><span>Python</span><span>Machine learning</span><span>CSO data</span></div>
+                <button class="btn btn-outline-ink mt-auto" type="button"
+                        data-bs-toggle="modal" data-bs-target="#projectModal"
+                        data-title="Irish Property Price Prediction (Final Year Project)"
+                        data-year="4th year &middot; in progress"
+                        data-tech="Python, pandas, machine learning, data visualisation"
+                        data-description="My final year project predicts the Irish Residential Property Price Index using official Central Statistics Office data (table HPM09). It covers data cleaning, exploring trends across regions and dwelling types, building forecasting models and comparing them against simple baselines."
+                        data-icon="bi-graph-up-arrow">View details</button>
+              </div>
+            </article>
+          </div>
+
+        </div>
+
+      
+        <div id="noResults" class="empty-state d-none" role="status">
+          <i class="bi bi-search" aria-hidden="true"></i>
+          <p class="mb-2">No projects match your search.</p>
+          <button id="resetFilters" class="btn btn-accent btn-sm" type="button">Show all projects</button>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="experience" class="section-pad section-tint">
+      <div class="container">
+        <p class="eyebrow">Experience</p>
+        <h2 class="section-title">Work placement &amp; employment</h2>
+
+        <ol class="timeline list-unstyled">
+          <li class="timeline-item">
+            <div class="card timeline-card">
+              <div class="card-body">
+                <div class="d-flex flex-wrap justify-content-between gap-2">
+                  <h3 class="h5 mb-0">On-Campus Internship Programme</h3>
+                  <span class="badge badge-soft">3rd year, Semester 2 &middot; Completed</span>
+                </div>
+                <p class="text-muted-2 mb-2">TU Dublin &middot; Work placement</p>
+                <p class="mb-0">Completed the on-campus internship programme as my 3rd-year work placement in the second semester.</p>
+              </div>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="card timeline-card">
+              <div class="card-body">
+                <div class="d-flex flex-wrap justify-content-between gap-2">
+                  <h3 class="h5 mb-0">Customer Sales Assistant</h3>
+                  <span class="badge badge-soft">Apr 2024 – Present</span>
+                </div>
+                <p class="text-muted-2 mb-2">Tesco &middot; Tallaght Village, Dublin 24</p>
+                <ul class="mb-0">
+                  <li>Work front of shop on tills and keep the shop floor stocked.</li>
+                  <li>Trusted by the store manager to train new staff.</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="card timeline-card">
+              <div class="card-body">
+                <div class="d-flex flex-wrap justify-content-between gap-2">
+                  <h3 class="h5 mb-0">Customer Sales Assistant</h3>
+                  <span class="badge badge-soft">Oct 2023 – Jan 2024</span>
+                </div>
+                <p class="text-muted-2 mb-2">SPAR / Top Oil &middot; Templeogue, Dublin 6W</p>
+                <ul class="mb-0">
+                  <li>Served hundreds of customers a day on tills and fuel sales.</li>
+                  <li>Kept service polite and efficient during busy periods.</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="card timeline-card">
+              <div class="card-body">
+                <div class="d-flex flex-wrap justify-content-between gap-2">
+                  <h3 class="h5 mb-0">Sales Assistant</h3>
+                  <span class="badge badge-soft">Dec 2020 – Aug 2021</span>
+                </div>
+                <p class="text-muted-2 mb-2">Dunnes Stores &middot; Swan Centre, Rathmines</p>
+                <ul class="mb-0">
+                  <li>Worked across drapery, grocery and homeware.</li>
+                  <li>Received stock, built merchandise displays and worked on tills.</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+
+    <section id="skills" class="section-pad">
+      <div class="container">
+        <p class="eyebrow">Skills &amp; achievements</p>
+        <h2 class="section-title">What I bring</h2>
+
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-7">
+            <ul class="nav nav-tabs skill-tabs" id="skillTabs" role="tablist">
+              <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="tech-tab" data-bs-toggle="tab" data-bs-target="#techPane"
+                        type="button" role="tab" aria-controls="techPane" aria-selected="true">Technical</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="pro-tab" data-bs-toggle="tab" data-bs-target="#proPane"
+                        type="button" role="tab" aria-controls="proPane" aria-selected="false">Professional</button>
+              </li>
+            </ul>
+            <div class="tab-content pt-4">
+              <div class="tab-pane fade show active" id="techPane" role="tabpanel" aria-labelledby="tech-tab" tabindex="0">
+                <div class="skill-group">
+                  <h3 class="h6">Languages</h3>
+                  <span class="skill-chip">Python</span><span class="skill-chip">JavaScript</span><span class="skill-chip">HTML5</span><span class="skill-chip">CSS3</span><span class="skill-chip">SQL</span>
+                </div>
+                <div class="skill-group">
+                  <h3 class="h6">Frameworks &amp; libraries</h3>
+                  <span class="skill-chip">Django</span><span class="skill-chip">Bootstrap 5</span><span class="skill-chip">TensorFlow / Keras</span><span class="skill-chip">pandas</span>
+                </div>
+                <div class="skill-group">
+                  <h3 class="h6">Data &amp; infrastructure</h3>
+                  <span class="skill-chip">Database design</span><span class="skill-chip">Big data technologies</span><span class="skill-chip">Cloud &amp; distributed computing</span><span class="skill-chip">Networking</span>
+                </div>
+                <div class="skill-group mb-0">
+                  <h3 class="h6">Tools &amp; practice</h3>
+                  <span class="skill-chip">Git &amp; GitHub</span><span class="skill-chip">Software testing</span><span class="skill-chip">Information security</span><span class="skill-chip">VS Code</span>
+                </div>
+              </div>
+              <div class="tab-pane fade" id="proPane" role="tabpanel" aria-labelledby="pro-tab" tabindex="0">
+                <div class="row row-cols-1 row-cols-sm-2 g-3">
+                  <div class="col"><div class="soft-skill"><i class="bi bi-chat-dots" aria-hidden="true"></i><div><strong>Communication</strong><p>Clear with customers, colleagues and new staff.</p></div></div></div>
+                  <div class="col"><div class="soft-skill"><i class="bi bi-stopwatch" aria-hidden="true"></i><div><strong>Working under pressure</strong><p>Calm and efficient at peak times and deadlines.</p></div></div></div>
+                  <div class="col"><div class="soft-skill"><i class="bi bi-people" aria-hidden="true"></i><div><strong>Leadership</strong><p>Trusted to train new team members at Tesco.</p></div></div></div>
+                  <div class="col"><div class="soft-skill"><i class="bi bi-lightning-charge" aria-hidden="true"></i><div><strong>Self-motivation</strong><p>Take the initiative and adapt quickly to new tools.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <h3 class="h5 mb-3">Achievements</h3>
+            <ul class="list-group achievement-list">
+              <li class="list-group-item"><i class="bi bi-award" aria-hidden="true"></i><span><strong>A grade</strong> in Cloud Services &amp; Distributed Computing</span></li>
+              <li class="list-group-item"><i class="bi bi-building-check" aria-hidden="true"></i><span><strong>Completed</strong> on-campus internship programme</span></li>
+              <li class="list-group-item"><i class="bi bi-person-check" aria-hidden="true"></i><span><strong>Selected to train</strong> new staff at Tesco</span></li>
+              <li class="list-group-item"><i class="bi bi-diagram-3" aria-hidden="true"></i><span><strong>Two full-stack Django apps</strong> built and delivered</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="contact" class="section-pad section-tint">
+      <div class="container">
+        <p class="eyebrow">Contact</p>
+        <h2 class="section-title">Let's talk</h2>
+
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-7">
+            <div class="card form-card">
+              <div class="card-body p-4">
+                <p class="small mb-4">Fields marked <span class="req" aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required.</p>
+                <form id="contactForm" class="needs-validation" novalidate>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label class="form-label" for="fullName">Full name <span class="req" aria-hidden="true">*</span></label>
+                      <input class="form-control" id="fullName" name="fullName" type="text"
+                             autocomplete="name" minlength="2" required>
+                      <div class="invalid-feedback">Please enter your name (at least 2 characters).</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label" for="email">Email <span class="req" aria-hidden="true">*</span></label>
+                      <input class="form-control" id="email" name="email" type="email"
+                             autocomplete="email" required>
+                      <div class="invalid-feedback">Please enter a valid email, like name@company.ie.</div>
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label" for="subject">What's it about? <span class="req" aria-hidden="true">*</span></label>
+                      <select class="form-select" id="subject" name="subject" required>
+                        <option value="" selected disabled>Choose a topic…</option>
+                        <option>Graduate or junior role</option>
+                        <option>Internship</option>
+                        <option>Project collaboration</option>
+                        <option>Something else</option>
+                      </select>
+                      <div class="invalid-feedback">Please choose a topic.</div>
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label" for="message">Message <span class="req" aria-hidden="true">*</span></label>
+                      <textarea class="form-control" id="message" name="message" rows="5"
+                                minlength="10" maxlength="600" required aria-describedby="charCount"></textarea>
+                      <div class="d-flex justify-content-between">
+                        <div class="invalid-feedback">Please write at least 10 characters.</div>
+                        <small id="charCount" class="text-muted-2 ms-auto">0 / 600</small>
+                      </div>
+                    </div>
+                    <div class="col-12">
+                      <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="consent" name="consent" required>
+                        <label class="form-check-label" for="consent">
+                          I'm happy for Max to reply to me by email. <span class="req" aria-hidden="true">*</span>
+                        </label>
+                        <div class="invalid-feedback">Please tick this box so Max can reply.</div>
+                      </div>
+                    </div>
+                    <div class="col-12">
+                      <button id="sendBtn" type="submit" class="btn btn-accent btn-lg">
+                        <span class="btn-label">Send message</span>
+                        <span class="spinner-border spinner-border-sm ms-2 d-none" aria-hidden="true"></span>
+                      </button>
+                    </div>
+                  </div>
+                </form>
+                <div id="formSuccess" class="alert alert-success d-none mt-4 mb-0" role="status" tabindex="-1"></div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="col-lg-5">
+            <h3 class="h5">Other ways to reach me</h3>
+            <p>I usually reply within a day or two.</p>
+            <ul class="list-group contact-list">
+              <li class="list-group-item d-flex align-items-center gap-3">
+                <i class="bi bi-envelope" aria-hidden="true"></i>
+                <div class="flex-grow-1">
+                  <span class="d-block small text-muted-2">Email</span>
+                  <a href="mailto:maxleddy11@gmail.com">maxleddy11@gmail.com</a>
+                </div>
+                <button class="btn btn-sm btn-outline-ink copy-email" type="button"
+                        data-email="maxleddy11@gmail.com" aria-label="Copy email address">
+                  <i class="bi bi-clipboard" aria-hidden="true"></i>
+                </button>
+              </li>
+              <li class="list-group-item d-flex align-items-center gap-3">
+                <i class="bi bi-linkedin" aria-hidden="true"></i>
+                <div>
+                  <span class="d-block small text-muted-2">LinkedIn</span>
+                  <a href="https://www.linkedin.com/in/max-sri-uttha11/" target="_blank" rel="noopener">Max Sri-uttha</a>
+                </div>
+              </li>
+              <li class="list-group-item d-flex align-items-center gap-3">
+                <i class="bi bi-github" aria-hidden="true"></i>
+                <div>
+                  <span class="d-block small text-muted-2">GitHub</span>
+                  <a href="https://github.com/Max-Sri-uttha" target="_blank" rel="noopener">Max-Sri-uttha</a>
+                </div>
+              </li>
+              <li class="list-group-item d-flex align-items-center gap-3">
+                <i class="bi bi-geo-alt" aria-hidden="true"></i>
+                <div>
+                  <span class="d-block small text-muted-2">Location</span>
+                  Dublin, Ireland
+                </div>
+              </li>
+            </ul>
+            <p class="small mt-3 mb-0"><i class="bi bi-info-circle me-1" aria-hidden="true"></i>References available on request.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="hobbies" class="section-pad">
+      <div class="container">
+        <p class="eyebrow">Hobbies &amp; interests</p>
+        <h2 class="section-title">Outside of tech</h2>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+          <div class="col"><div class="hobby-card"><i class="bi bi-flag" aria-hidden="true"></i><h3 class="h6">Golf</h3><p>Out on the course whenever I get the chance. It takes patience and focus.</p></div></div>
+          <div class="col"><div class="hobby-card"><i class="bi bi-trophy" aria-hidden="true"></i><h3 class="h6">Football</h3><p>Playing and watching. I enjoy the teamwork and the competition.</p></div></div>
+          <div class="col"><div class="hobby-card"><i class="bi bi-car-front" aria-hidden="true"></i><h3 class="h6">Cars</h3><p>A big interest of mine, and the inspiration for two of my Django projects.</p></div></div>
+          <div class="col"><div class="hobby-card"><i class="bi bi-controller" aria-hidden="true"></i><h3 class="h6">Gaming</h3><p>How I unwind, and part of what got me interested in how software is built.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0">&copy; <span id="year">2026</span> Max James Sri-uttha</p>
+      <p class="mb-0"><a href="features.html">Components &amp; features used</a></p>
+    </div>
+  </footer>
+
+
+  <a href="#home" id="backToTop" class="btn btn-accent back-to-top" aria-label="Back to top">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </a>
+
+
+  <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="contactModalTitle">Contact Max</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <ul class="list-unstyled modal-contact mb-0">
+            <li><i class="bi bi-envelope" aria-hidden="true"></i><a href="mailto:maxleddy11@gmail.com">maxleddy11@gmail.com</a></li>
+            <li><i class="bi bi-linkedin" aria-hidden="true"></i><a href="https://www.linkedin.com/in/max-sri-uttha11/" target="_blank" rel="noopener">LinkedIn: Max Sri-uttha</a></li>
+            <li><i class="bi bi-github" aria-hidden="true"></i><a href="https://github.com/Max-Sri-uttha" target="_blank" rel="noopener">GitHub: Max-Sri-uttha</a></li>
+            <li><i class="bi bi-geo-alt" aria-hidden="true"></i>Dublin, Ireland</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-ink copy-email" data-email="maxleddy11@gmail.com">
+            <i class="bi bi-clipboard me-1" aria-hidden="true"></i>Copy email
+          </button>
+          <button id="goToContact" class="btn btn-accent" type="button" data-bs-dismiss="modal">Send a message</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="projectModalTitle">Project</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <div id="projectModalIcon" class="modal-icon"><i class="bi" aria-hidden="true"></i></div>
+            <span id="projectModalYear" class="badge badge-soft"></span>
+          </div>
+          <p id="projectModalDescription"></p>
+          <h3 class="h6 mb-1">Technologies</h3>
+          <p id="projectModalTech" class="mb-0"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="toast-container position-fixed bottom-0 start-50 translate-middle-x p-3">
+    <div id="copyToast" class="toast align-items-center" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body"><i class="bi bi-check2-circle me-2" aria-hidden="true"></i><span id="copyToastText">Email copied to clipboard.</span></div>
+        <button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
